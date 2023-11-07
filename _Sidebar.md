@@ -1,1 +1,1 @@
-[Home](wiki#del-proyecto)
+[Home](wiki)
