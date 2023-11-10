@@ -12,6 +12,11 @@
 ![image](https://github.com/Strongrow/semana5_Pruebas-E2E/assets/142330691/7aa2d12d-1728-40c5-a0ff-25ec5d6bf03f)
  <br>
 
+**Postcondiciones:**
+
+* Descargar el proyecto 
+* Instalar las dependencias npm install
+* ejecutar npm run test
 
 **El objetivo de la prueba es:** Como usuario quiero logearme en el sistema ghost y poder editar un post que ya ha sido publicado.</br>
 
