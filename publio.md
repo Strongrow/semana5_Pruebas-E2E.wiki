@@ -1,5 +1,8 @@
 ## Pruebas Ejecutadas
 
+<hr>
+<hr>
+
 **Prueba PE18:** Editar un post  publicado
 
 **Precondiciones:** 
@@ -195,4 +198,5 @@ Ejemplo de salida
 Ejemplo de carpeta de screenshots
  
 [2023-11-09_20-15-38.zip](https://github.com/Strongrow/semana5_Pruebas-E2E/files/13314431/2023-11-09_20-15-38.zip)
-
+<hr>
+<hr>
