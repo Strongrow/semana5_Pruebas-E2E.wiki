@@ -1,6 +1,224 @@
-## Pruebas Ejecutadas
+## Pruebas Ejecutadas para las siguientes funcionalidades:
+
+* Crear tag
+* Borrar tag
+* Cancelar la eliminación de un tag
+* Editar un post draft
+* Editar un post published
 
 
+**Prueba PE021:** Crear Nuevo Tag
+
+**Precondiciones:** 
+
+* Tener ejecutando Ghost en local http://localhost:2368/ghost/
+
+**Postcondiciones:**
+
+* Descargar el proyecto 
+* Instalar las dependencias npm install
+* ejecutar npm run test
+
+**El objetivo de la prueba es:** Como usuario quiero logearme en el sistema ghost y crear un nuevo Tag diligenciando todos los campos.</br>
+
+Se define como patrón _Given-When-Then_ el siguiente Scenario.
+ 
+![image](https://github.com/Strongrow/semana5_Pruebas-E2E/assets/142330691/9d8f95f8-ce30-4729-963b-fc2be58e9828)
+
+
+El _step definitions_ es el siguiente:
+
+```
+const { Given, When, Then } = require('cucumber');
+const Role = require('testcafe').Role;
+const ghostPage = require('../support/pages/ghost-page');
+//const Selector = require('testcafe').Selector;
+
+Given('Abrir la pagina de ghost', async function () {
+    await testController.navigateTo(ghostPage.ghost.url());
+    await testController.takeScreenshot();
+});
+
+When('Ingreso el usuario {string}', async function (username) {
+    await testController.typeText(ghostPage.ghost.loginUsername(), username);
+    await testController.takeScreenshot();
+});
+
+When('Ingreso el password {string}', async function (password) {
+    await testController.typeText(ghostPage.ghost.loginPassword(), password);
+    await testController.takeScreenshot();
+});
+
+When('Dar click en el boton Login', async function () {
+    await testController.click(ghostPage.ghost.loginButton());
+    await testController.takeScreenshot();
+});
+
+
+When('Ir al menu Tags', async function () {
+    await testController.click(ghostPage.ghost.menuTags());
+    await testController.takeScreenshot();
+});
+
+When('Dar click en el boton New Tag', async function () {
+    await testController.click(ghostPage.ghost.botonNewTag());
+    await testController.takeScreenshot();
+});
+
+When('Diligenciar el campo Name {string}', async function (name) {
+    await testController.typeText(ghostPage.ghost.newTag_tag_name(), name);
+    await testController.takeScreenshot();
+});
+
+When('Diligenciar el campo Color {string}', async function (color) {
+    await testController.typeText(ghostPage.ghost.newTag_data_test_input(), color);
+    await testController.takeScreenshot();
+});
+
+When('Diligenciar el campo description {string}', async function (descripcion) {
+    await testController.typeText(ghostPage.ghost.newTag_tag_description(), descripcion);
+    await testController.takeScreenshot();
+});
+
+When('Dar click en el boton save', async function () {
+    await testController.click(ghostPage.ghost.buttonSaveNewTag());
+    await testController.takeScreenshot();
+});
+
+When('Dar click al menu Tags', async function () {
+    await testController.click(ghostPage.ghost.menuTags());
+    await testController.takeScreenshot();
+});
+
+
+Then('Verificar el nuevo tag {string}', async function (tag_name) {
+
+    const elWithAttrName = await ghostPage.ghost.lista_tags_name(tag_name).exists;
+    //console.log("----------- "+elWithAttrName);
+
+    await testController.expect(elWithAttrName).ok();
+
+});
+
+
+```
+
+El patrón _Page Object_ que esta definido para este conjunto de pruebas esta en la carpeta  /support/pages/ghost-page.js
+
+La definición es la siguiente:
+
+```
+const { Selector } = require('testcafe');
+
+// Selectors
+function select(selector) {
+    return Selector(selector).with({ boundTestRun: testController });
+}
+
+
+exports.ghost = {
+    url: function () {
+        return 'http://localhost:2368/ghost';
+    },
+
+    loginUsername: function () {
+        return select('input#identification');
+    },
+
+    loginPassword: function () {
+        return select('input#password');
+    },
+
+    loginButton: function () {
+        return select('[data-test-button="sign-in"]');
+    },
+
+    menuTags: function () {
+        return select('[href="#/tags/"]');
+    },
+
+    menuPost: function () {
+        return select('[href="#/posts/"]');
+    },
+
+    botonNewTag: function () {
+        return select('[href="#/tags/new/"]');
+    },
+
+    newTag_tag_name: function () {
+        return select('input#tag-name');
+    },
+
+    newTag_data_test_input: function () {
+        return select('[data-test-input="accentColor"]');
+    },
+
+    newTag_tag_description: function () {
+        return select('[data-test-input="tag-description"]');
+    },
+
+    buttonSaveNewTag: function () {
+        return select('[data-test-button="save"]');
+    },
+
+    lista_tags_name: function () {
+        //const x ="[href='#/tags/"+""+tag_name+"/']";
+        //console.log("++++++++++++ "+x);
+        return select('[href="#/tags/nuevo-tag-13-3/"]');
+    },
+
+    boton_delete_tag: function () {
+
+        return select('[data-test-button="delete-tag"]');
+    },
+
+    boton_delete_tag_confirmar: function () {
+
+        return select('[data-test-button="confirm"]');
+    },
+
+    boton_delete_tag_cancelar: function () {
+
+        return select('[data-test-button="cancel"]');
+    },
+
+
+    boton_editar_post_draft: function () {
+
+        return select('[data-test-post-id="6545db8b64420c0a1c9a51e0"]');
+    },
+
+    text_area_titulo_post_draft: function () {
+        return select('[placeholder="Post title"]');
+    },
+
+    boton_editar_post_published: function () {
+
+        return select('[data-test-post-id="65284a5d735c9e3984aa0685"]');
+    },
+
+    text_area_titulo_post_published: function () {
+        return select('[placeholder="Post title"]');
+    },
+
+    boton_update_post_published: function () {
+        return select('[data-test-button="publish-save"]');
+    },
+
+};
+
+```
+Ejemplo de ejecución 
+![image](https://github.com/Strongrow/semana5_Pruebas-E2E/assets/142330691/3440fb63-8293-454e-bc15-cb642c7009e8)
+Ejemplo de salida
+![image](https://github.com/Strongrow/semana5_Pruebas-E2E/assets/142330691/687f93a9-8337-432c-940d-116a4591cd37)
+
+Ejemplo de carpeta de screenshots
+ 
+[2023-11-09_20-15-38.zip](https://github.com/Strongrow/semana5_Pruebas-E2E/files/13314431/2023-11-09_20-15-38.zip)
+
+<hr>
+<hr>
 **Prueba PE023:** Cancelar eliminar el tag del listado
 
 **Precondiciones:** 
@@ -196,11 +414,6 @@ Ejemplo de salida
 Ejemplo de carpeta de screenshots
  
 [2023-11-09_20-15-38.zip](https://github.com/Strongrow/semana5_Pruebas-E2E/files/13314431/2023-11-09_20-15-38.zip)
-
-
-<hr>
-<hr>
-
 
 <hr>
 <hr>
