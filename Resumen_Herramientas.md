@@ -1,6 +1,46 @@
 ## Pros y contras de las herramientas
 
-**Pros de Cypress:**
+## Pros Cucumber
+   
+* Lenguaje natural: Cucumber permite escribir escenarios de prueba en un lenguaje natural, lo que facilita la comunicación entre los equipos de desarrollo y pruebas. Los escenarios se escriben en un formato conocido como "Gherkin", que es fácil de entender tanto para personas técnicas como no técnicas.
+
+* Colaboración: Cucumber fomenta la colaboración entre desarrolladores, probadores y otros miembros del equipo, ya que todos pueden participar en la definición de los escenarios de prueba.
+
+* Documentación viva: Los escenarios de Cucumber actúan como documentación viva de cómo se supone que debe funcionar una aplicación. Esto facilita la comprensión de los requisitos y el comportamiento esperado de la aplicación.
+
+* Automatización: Cucumber se puede usar para automatizar pruebas de aceptación y pruebas de comportamiento. Una vez que se escriben los escenarios de prueba, se pueden ejecutar automáticamente en varias ocasiones, lo que ahorra tiempo y reduce la posibilidad de errores humanos.
+
+* Reutilización de pasos: Cucumber permite reutilizar pasos de prueba en diferentes escenarios, lo que ahorra tiempo en la escritura de pruebas y facilita el mantenimiento.
+
+* Integre con múltiples lenguajes y marcos: Cucumber es compatible con varios lenguajes de programación, como Java, Ruby, Python, y se puede integrar con varios marcos de automatización, como Selenium y Appium.
+
+* Reportes detallados: Cucumber genera informes detallados después de la ejecución de pruebas, lo que facilita la identificación y corrección de problemas en la aplicación.
+
+* Compatibilidad con BDD: Cucumber se utiliza comúnmente en conjunto con el Desarrollo Guiado por Comportamiento (BDD), lo que ayuda a garantizar que el software se construya de acuerdo con los requisitos y el comportamiento esperado.
+
+* Flexibilidad: Cucumber es una herramienta versátil que se puede utilizar en una variedad de escenarios de prueba, desde pruebas de interfaz de usuario hasta pruebas de servicios web y API.
+
+* Compatibilidad con múltiples plataformas: Cucumber puede utilizarse para probar aplicaciones web, aplicaciones móviles, aplicaciones de escritorio y servicios web, lo que lo convierte en una opción adecuada para una amplia gama de proyectos.
+
+## Contras Cucumber: 
+
+* Curva de aprendizaje: Para aquellos que no están familiarizados con Cucumber y el formato Gherkin, puede llevar tiempo aprender a escribir escenarios de prueba de manera efectiva en este formato. Esto puede ser una barrera para nuevos usuarios.
+
+* Necesita un conocimiento técnico sólido: Aunque Cucumber permite la colaboración entre equipos técnicos y no técnicos, es fundamental contar con conocimientos técnicos para implementar de manera efectiva la automatización de pruebas. La creación de los "pasos" que definen el comportamiento de la aplicación requiere habilidades de programación.
+
+* Mantenimiento continuo: A medida que una aplicación evoluciona con el tiempo, los escenarios de prueba escritos en Cucumber deben actualizarse y mantenerse para reflejar los cambios en la aplicación. El mantenimiento continuo puede requerir tiempo y recursos considerables.
+
+* Rendimiento: La ejecución de pruebas automatizadas en Cucumber puede ser más lenta en comparación con algunas otras herramientas de automatización, lo que puede ser un problema en proyectos grandes o con una gran cantidad de pruebas.
+
+* Configuración inicial: Configurar el entorno de automatización de pruebas y establecer la infraestructura adecuada para ejecutar las pruebas en Cucumber puede ser un proceso complejo y llevar tiempo.
+
+* Dependencia de otros marcos: Aunque Cucumber es compatible con varios lenguajes de programación y marcos de automatización, a veces puede requerir la integración con otras herramientas y bibliotecas, lo que puede complicar la configuración inicial y el mantenimiento.
+
+* Posible falta de cobertura: Cucumber se enfoca principalmente en pruebas de comportamiento y pruebas de aceptación, por lo que puede no ser la mejor opción para pruebas unitarias o pruebas de rendimiento, lo que podría dejar lagunas en la cobertura de pruebas.
+
+* Sobrecarga de documentación: Aunque la documentación viva es una ventaja, en proyectos grandes o en los que se escriben muchos escenarios, la cantidad de documentación generada puede ser abrumadora
+
+## Pros de Cypress:
 
 * Facilidad de uso: Cypress se destaca por su sencillez y facilidad de uso. Su API intuitiva permite a los desarrolladores y probadores crear pruebas de manera efectiva y rápida. Las pruebas se escriben en JavaScript, lo que facilita su adopción por parte de equipos de desarrollo.
 
@@ -12,7 +52,7 @@
 
 * Integración con otras herramientas: Cypress se integra con numerosas herramientas de desarrollo y CI/CD, como Jenkins, CircleCI y Travis CI, lo que facilita la incorporación de las pruebas automatizadas en el flujo de trabajo de desarrollo
   
-**Contras Cypress:**
+## Contras Cypress:
 
 * Soporte limitado para aplicaciones móviles: Cypress está diseñado principalmente para pruebas de aplicaciones web en navegadores de escritorio, por lo que no es la mejor opción para pruebas de aplicaciones móviles nativas o híbridas. Para pruebas móviles, se requieren herramientas específicas.
 
