@@ -82,7 +82,7 @@ Then('Verificar el nombre editado', async function () {
 
 ```
 
-El patrón Page Object que esta definido para este conjunto de pruebas esta en la carpeta  /support/pages/ghost-page.js
+El patrón _Page Object_ que esta definido para este conjunto de pruebas esta en la carpeta  /support/pages/ghost-page.js
 
 La definición es la siguiente:
 
