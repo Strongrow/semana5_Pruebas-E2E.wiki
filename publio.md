@@ -1,10 +1,10 @@
 ## Pruebas Ejecutadas para las siguientes funcionalidades:
 
-* Crear tag
-* Borrar tag
-* Cancelar la eliminación de un tag
-* Editar un post draft
-* Editar un post published
+* Crear Nuevo Tag PE021
+* Eliminar Tag PE022
+* Cancelar eliminar el tag del listado PE023
+* Editar un post no publicado PE19
+* Editar un post publicado PE19
 
 
 **Prueba PE021:** Crear Nuevo Tag
