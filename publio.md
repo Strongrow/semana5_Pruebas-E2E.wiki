@@ -12,6 +12,9 @@
 ![image](https://github.com/Strongrow/semana5_Pruebas-E2E/assets/142330691/7aa2d12d-1728-40c5-a0ff-25ec5d6bf03f)
  <br>
 
+El dato lo puede encontrar en la tabla de post.
+![image](https://github.com/Strongrow/semana5_Pruebas-E2E/assets/142330691/30a846fc-a2e5-4481-8fd5-58e608a0f2b9)
+ 
 **Postcondiciones:**
 
 * Descargar el proyecto 
