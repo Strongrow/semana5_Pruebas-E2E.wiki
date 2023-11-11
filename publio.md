@@ -1,4 +1,12 @@
-## Pruebas Ejecutadas para las siguientes funcionalidades:
+## Pruebas Ejecutadas para framework cypress con las siguientes funcionalidades:
+
+* Crear Nuevo Tag PE021
+* Eliminar Tag PE022
+* Cancelar eliminar el tag del listado PE023
+* Editar un post no publicado PE19
+* Editar un post publicado PE19
+
+## Pruebas Ejecutadas para framework cucumber con las siguientes funcionalidades:
 
 * Crear Nuevo Tag PE021
 * Eliminar Tag PE022
