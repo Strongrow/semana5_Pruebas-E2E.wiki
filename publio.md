@@ -18,6 +18,7 @@
 * Abrir el proyecto con la herramienta
 * Seleccionar la prueba 
 ![image](https://github.com/Strongrow/semana5_Pruebas-E2E/assets/142330691/3b192a8b-19c6-4c96-a71e-57ed63321478)
+![image](https://github.com/Strongrow/semana5_Pruebas-E2E/assets/142330691/339f0332-3338-43d9-bfd7-7722e5fc33be)
 
 ## Pruebas Ejecutadas para framework kraken con las siguientes funcionalidades:
 
