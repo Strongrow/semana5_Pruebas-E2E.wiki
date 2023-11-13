@@ -6,6 +6,45 @@
 * Editar un post no publicado PE19
 * Editar un post publicado PE19
 
+**Precondiciones:** 
+
+* Tener ejecutando Ghost en local http://localhost:2368/ghost/
+
+**Postcondiciones:**
+
+* Descargar el proyecto 
+* Instalar las dependencias npm install
+* npx cypress run --spec "cypress/e2e/1-getting-started/create-tag.cy.js" --config video=true  
+* Abrir el proyecto con la herramienta
+* Seleccionar la prueba 
+![image](https://github.com/Strongrow/semana5_Pruebas-E2E/assets/142330691/3b192a8b-19c6-4c96-a71e-57ed63321478)
+
+
+
+
+## Pruebas Ejecutadas para framework kraken con las siguientes funcionalidades:
+
+* Crear Nuevo Tag PE021
+* Eliminar Tag PE022
+* Cancelar eliminar el tag del listado PE023
+* Editar un post no publicado PE19
+* Editar un post publicado PE19
+
+**Precondiciones:** 
+
+* Tener ejecutando Ghost en local http://localhost:2368/ghost/
+
+**Postcondiciones:**
+
+* Descargar el proyecto 
+* Instalar las dependencias npm install
+* npx kraken-node run  
+
+Ejemplo de salida: <br>
+![image](https://github.com/Strongrow/semana5_Pruebas-E2E/assets/142330691/f89943b0-fab3-4c0e-94a4-3d16e687483c)
+
+
+
 ## Pruebas Ejecutadas para framework cucumber con las siguientes funcionalidades:
 
 * Crear Nuevo Tag PE021
