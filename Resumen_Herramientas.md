@@ -60,3 +60,39 @@
 
 * **Menos madurez en comparación con algunas herramientas más establecidas:** A pesar de su creciente popularidad, Cypress es una herramienta relativamente nueva en comparación con algunas herramientas de automatización de pruebas más establecidas, como Selenium. Esto puede llevar a problemas de estabilidad y cambios más frecuentes en la API a medida que la herramienta evoluciona.
 
+## Pros de Kraken
+
+* **Estructura organizada**: KrakenJS promueve una estructura organizada para las aplicaciones web. Utiliza el concepto de módulos y permite dividir la aplicación en componentes reutilizables y fáciles de mantener.
+
+* **Escalabilidad**: KrakenJS es escalable y permite desarrollar aplicaciones web grandes y complejas. Se puede crear módulos independientes y agregarlos a medida que crece la aplicación.
+
+* **Soporte para middleware**: Al estar construido sobre Express.js, KrakenJS hereda todas las características y capacidades de Express, incluyendo el uso de middleware. Esto facilita la incorporación de middleware personalizados o de terceros en la aplicación.
+
+* **Manejo de rutas avanzado**: KrakenJS proporciona un sistema de enrutamiento avanzado que permite definir rutas de manera organizada y proporciona un mayor control sobre cómo se gestionan las solicitudes.
+
+* **Configuración centralizada**: KrakenJS utiliza una configuración centralizada en un archivo config.json, lo que facilita la gestión de la configuración de la aplicación. Esto permite cambiar la configuración sin modificar el código fuente.
+
+* **Integración de aplicaciones**: Puede integrar fácilmente aplicaciones web existentes en KrakenJS y utilizarlas como módulos dentro de una aplicación Kraken.
+
+* **Soporte para rendimiento**: KrakenJS se esfuerza por ser rápido y eficiente. Ofrece técnicas de almacenamiento en caché y gestión de recursos para optimizar el rendimiento de la aplicación.
+
+* **Soporte para internacionalización y localización**: KrakenJS ofrece soporte para la internacionalización y localización, lo que facilita la creación de aplicaciones web multilingües.
+
+
+## Contras Kraken
+
+* **Menos popularidad:** En comparación con otros marcos web como Express.js, KrakenJS es menos popular y tiene una comunidad más pequeña. Esto puede limitar la disponibilidad de recursos, documentación y soporte de la comunidad.
+
+* **Curva de aprendizaje:** KrakenJS tiene una curva de aprendizaje, especialmente si no se esta familiarizado con su estructura modular y convenciones. Puede llevar tiempo acostumbrarse a su forma de trabajar.
+
+* **Menos flexibilidad:** Aunque KrakenJS proporciona una estructura organizada, esta estructura también puede ser restrictiva en algunos casos. Puede que no sea la mejor opción si necesitas una flexibilidad extrema en la organización de la aplicación.
+
+* **Limitaciones en la elección de módulos de terceros:** KrakenJS promueve la reutilización de módulos, pero esto puede limitar tu capacidad para elegir módulos de terceros si no están diseñados para trabajar con KrakenJS.
+
+* **Complejidad adicional en proyectos pequeños:** La estructura modular y las convenciones de KrakenJS pueden ser excesivas para proyectos web pequeños y simples. En tales casos, otros marcos más ligeros pueden ser una mejor opción.
+
+* **No es la mejor opción para aplicaciones SPA (Single Page Applications):** KrakenJS está más orientado a aplicaciones web de múltiples páginas (MPA) en lugar de aplicaciones de una sola página (SPA). 
+
+* **Limitaciones en el ecosistema de plugins y extensiones:** En comparación con marcos más populares, KrakenJS puede tener un ecosistema de plugins y extensiones más limitado, lo que puede dificultar la incorporación de funcionalidades adicionales.
+
+
