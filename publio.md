@@ -19,9 +19,6 @@
 * Seleccionar la prueba 
 ![image](https://github.com/Strongrow/semana5_Pruebas-E2E/assets/142330691/3b192a8b-19c6-4c96-a71e-57ed63321478)
 
-
-
-
 ## Pruebas Ejecutadas para framework kraken con las siguientes funcionalidades:
 
 * Crear Nuevo Tag PE021
@@ -33,6 +30,7 @@
 **Precondiciones:** 
 
 * Tener ejecutando Ghost en local http://localhost:2368/ghost/
+* Seleccionar la prueba destino y deshabilitar las demás.
 
 **Postcondiciones:**
 
@@ -42,8 +40,6 @@
 
 Ejemplo de salida: <br>
 ![image](https://github.com/Strongrow/semana5_Pruebas-E2E/assets/142330691/f89943b0-fab3-4c0e-94a4-3d16e687483c)
-
-
 
 ## Pruebas Ejecutadas para framework cucumber con las siguientes funcionalidades:
 
