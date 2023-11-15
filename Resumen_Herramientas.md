@@ -1,5 +1,53 @@
 ## Pros y contras de las herramientas
 
+## Semana 6
+
+## Pros ResembleJS
+* **Comparación visual precisa:** ResembleJS ofrece comparaciones de imágenes a nivel de píxeles, permitiendo una evaluación precisa de las diferencias visuales entre dos imágenes.
+* **Automatización de pruebas visuales:** Es útil para la automatización de pruebas en el desarrollo web, especialmente cuando se trata de verificar cambios visuales en una interfaz de usuario.
+* **Detección de cambios sutiles:** Pueden detectar cambios sutiles en el diseño o en la presentación de una página web, lo que puede ser difícil de identificar mediante métodos convencionales.
+* **Integración con pruebas automatizadas:** Puede integrarse fácilmente en flujos de trabajo de pruebas automatizadas, permitiendo a los desarrolladores y equipos de prueba identificar rápidamente problemas visuales.
+* **Retroalimentación rápida:** Ayuda a proporcionar una retroalimentación rápida sobre cualquier cambio visual que se haya introducido durante el desarrollo, facilitando la detección temprana de posibles problemas.
+* **Compatibilidad con varios formatos de imagen:** Es compatible con una variedad de formatos de imagen, lo que permite comparar imágenes en diferentes contextos y proyectos.
+* **Personalización de tolerancia:** Permiten ajustar la tolerancia para manejar diferencias mínimas o aceptar ciertos cambios, lo que hace que la comparación sea más flexible según las necesidades del proyecto.
+* **Facilita la depuración de problemas visuales:** Ayuda a los desarrolladores a identificar rápidamente las áreas específicas de una página web que han cambiado, lo que facilita la depuración de problemas visuales.
+
+## Contras ResembleJS
+* **Sensibilidad a cambios irrelevantes:** Algunas bibliotecas pueden ser demasiado sensibles y detectar diferencias incluso en cambios insignificantes que no afectan la experiencia del usuario. Esto puede generar falsos positivos y requerir ajustes constantes.
+* **Rendimiento:** Dependiendo de la complejidad de las imágenes y la cantidad de comparaciones que se están realizando, estas bibliotecas pueden consumir recursos y afectar el rendimiento de las pruebas automatizadas.
+* **Configuración delicada:** Configurar los parámetros de tolerancia y otros ajustes puede ser un proceso delicado. Ajustarlos incorrectamente puede llevar a pasar por alto cambios significativos o, por el contrario, identificar falsamente diferencias.
+* **Limitaciones en la detección de cambios dinámicos:** Algunas bibliotecas pueden tener dificultades para detectar cambios dinámicos en una página web, como animaciones o interacciones en tiempo real, ya que están diseñadas principalmente para comparar imágenes estáticas.
+* **Dependencia de la calidad de las imágenes de referencia:** La precisión de las comparaciones depende en gran medida de la calidad y la consistencia de las imágenes de referencia utilizadas en las pruebas.
+* **Problemas con contenido dinámico:** En sitios web con contenido dinámico o generado dinámicamente, las bibliotecas de comparación de imágenes pueden tener dificultades para manejar cambios en tiempo real.
+* **Incapacidad para interpretar cambios contextuales:** Pueden tener dificultades para comprender el contexto de los cambios y discernir si un cambio visual es un error o una mejora planificada.
+* **Complejidad en escenarios multiplataforma:** En proyectos que deben admitir múltiples plataformas y dispositivos, puede ser desafiante adaptar las pruebas de comparación de imágenes para abordar las variaciones en el rendimiento visual.
+
+## Pros BackstopJS
+
+* **Automatización de pruebas visuales:** BackstopJS permite la automatización de pruebas de regresión visual, lo que facilita la detección de cambios visuales no deseados o errores en una aplicación web después de realizar modificaciones.
+* **Integración sencilla:** Puede integrarse fácilmente en flujos de trabajo de desarrollo y sistemas de integración continua (CI) para ejecutar pruebas de regresión visual automáticamente como parte del proceso de desarrollo.
+* **Comparación de imágenes a nivel de píxeles:** BackstopJS realiza comparaciones a nivel de píxeles, lo que proporciona una evaluación precisa de las diferencias visuales entre versiones de una aplicación.
+* **Generación de informes visuales:** Genera informes visuales detallados que muestran las diferencias encontradas entre las versiones de la aplicación. Esto facilita la identificación y corrección de problemas visuales.
+* **Configuración flexible:** Permite a los desarrolladores configurar diversos aspectos de las pruebas, como la tolerancia a las diferencias y las áreas específicas de la interfaz de usuario que deben evaluarse.
+* **Capturas de pantalla automáticas:** BackstopJS puede realizar capturas de pantalla automáticamente en diferentes vistas de la aplicación, lo que facilita la comparación visual entre diferentes estados.
+* **Detección rápida de problemas:** Ayuda a detectar rápidamente problemas visuales que podrían pasar desapercibidos durante las pruebas manuales o pruebas automatizadas convencionales.
+* **Soporte para escenarios complejos:** Puede manejar escenarios complejos, como aplicaciones web con contenido dinámico o interacciones de usuario avanzadas.
+* **Revisión visual rápida:** Facilita la revisión visual rápida de los cambios introducidos en una aplicación, permitiendo a los desarrolladores y equipos de prueba validar visualmente nuevas funcionalidades o correcciones.
+
+
+## Contras BackstopJS
+
+* **Sensibilidad a cambios menores:** Puede ser demasiado sensible a cambios menores en la interfaz de usuario, lo que resulta en una mayor cantidad de falsos positivos. Esto puede requerir ajustes frecuentes en la configuración de tolerancia.
+* **Configuración inicial compleja:** Configurar BackstopJS y ajustar los parámetros para adaptarse a las necesidades específicas del proyecto puede ser una tarea compleja, especialmente para usuarios principiantes.
+* **Requiere mantenimiento continuo:** Las pruebas de regresión visual a menudo requieren mantenimiento continuo debido a la naturaleza cambiante de las aplicaciones web. Las actualizaciones en la interfaz de usuario pueden generar falsos positivos que deben abordarse.
+* **Consumo de recursos:** Dependiendo de la cantidad y complejidad de las pruebas, BackstopJS puede consumir recursos significativos, lo que podría afectar el rendimiento durante la ejecución de pruebas en grandes proyectos.
+* **No es una solución completa:** Las pruebas de regresión visual no deben ser la única forma de validar la calidad de una aplicación. Aunque son útiles para detectar cambios visuales, no reemplazan las pruebas unitarias, de integración y otros tipos de pruebas.
+* **Problemas con contenido dinámico:** Al igual que otras herramientas de comparación de imágenes, BackstopJS puede tener dificultades para manejar cambios dinámicos en la interfaz de usuario, como animaciones o actualizaciones en tiempo real.
+* **Requiere un entorno estable:** Para obtener resultados confiables, las pruebas de regresión visual a menudo requieren un entorno estable y controlado, lo que puede ser un desafío en proyectos donde el contenido cambia dinámicamente.
+* **Costo de aprendizaje:** Puede haber un costo de aprendizaje asociado con la implementación efectiva de BackstopJS, especialmente para equipos que no tienen experiencia previa en pruebas de regresión visual.
+
+## Semana 5
+
 ## Pros Cucumber
    
 * **Lenguaje natural:** Cucumber permite escribir escenarios de prueba en un lenguaje natural, lo que facilita la comunicación entre los equipos de desarrollo y pruebas. Los escenarios se escriben en un formato conocido como "Gherkin", que es fácil de entender tanto para personas técnicas como no técnicas.
