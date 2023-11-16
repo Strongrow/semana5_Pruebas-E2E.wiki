@@ -1,3 +1,451 @@
+## Pruebas ejecutadas para VRT sobre cucumber
+
+Ejemplo de salida: <br>
+
+```
+C:\Users\diazpd\Documents\MISO\Pruebas_automatizadas\semana5\entrega_semana_5\semana5_Pruebas-E2E>pruebas_vrt.bat
+
+C:\Users\diazpd\Documents\MISO\Pruebas_automatizadas\semana5\entrega_semana_5\semana5_Pruebas-E2E>cd C:\Users\diazpd\Documents\MISO\Pruebas_automatizadas\semana5\entrega_semana_5\semana5_Pruebas-E2E\ghost-e2e-cucumber
+
+C:\Users\diazpd\Documents\MISO\Pruebas_automatizadas\semana5\entrega_semana_5\semana5_Pruebas-E2E\ghost-e2e-cucumber>npm test -t .\features\create-tag.feature   && npm test -t .\features\create-tag_5_73.feature   && npm test -t .\features\delete-tag.feature   && npm test -t .\features\create-tag.feature   && npm test -t .\features\delete-tag_5_73.feature
+
+> ghost-cucumber@0.1.0 test C:\Users\diazpd\Documents\MISO\Pruebas_automatizadas\semana5\entrega_semana_5\semana5_Pruebas-E2E\ghost-e2e-cucumber
+> cucumber-js.cmd ".\features\create-tag.feature"
+
+ Running tests in:
+ - Chrome 119.0.0.0 / Windows 10
+
+ fixture
+...............
+
+1 scenario (1 passed)
+12 steps (12 passed)
+1m00.580s
+ √ test (screenshots: C:\Users\diazpd\Documents\MISO\Pruebas_automatizadas\semana5\entrega_semana_5\semana5_Pruebas-E2E\ghost-e2e-cucumber\reports\screenshots)
+
+ 1 passed (49s)
+
+> ghost-cucumber@0.1.0 test C:\Users\diazpd\Documents\MISO\Pruebas_automatizadas\semana5\entrega_semana_5\semana5_Pruebas-E2E\ghost-e2e-cucumber
+> cucumber-js.cmd ".\features\create-tag_5_73.feature"
+
+ Running tests in:
+ - Chrome 119.0.0.0 / Windows 10
+
+ fixture
+..------------------------------------------------------------------------------------
+Execution finished. Check the report under the reports folder
+.------------------------------------------------------------------------------------
+Execution finished. Check the report under the reports folder
+.------------------------------------------------------------------------------------
+Execution finished. Check the report under the reports folder
+.------------------------------------------------------------------------------------
+Execution finished. Check the report under the reports folder
+.------------------------------------------------------------------------------------
+Execution finished. Check the report under the reports folder
+.------------------------------------------------------------------------------------
+Execution finished. Check the report under the reports folder
+.------------------------------------------------------------------------------------
+Execution finished. Check the report under the reports folder
+.------------------------------------------------------------------------------------
+Execution finished. Check the report under the reports folder
+.------------------------------------------------------------------------------------
+Execution finished. Check the report under the reports folder
+.------------------------------------------------------------------------------------
+Execution finished. Check the report under the reports folder
+....
+
+1 scenario (1 passed)
+12 steps (12 passed)
+1m22.323s
+ √ test (screenshots: C:\Users\diazpd\Documents\MISO\Pruebas_automatizadas\semana5\entrega_semana_5\semana5_Pruebas-E2E\ghost-e2e-cucumber\reports\screenshots)
+
+ 1 passed (1m 10s)
+
+> ghost-cucumber@0.1.0 test C:\Users\diazpd\Documents\MISO\Pruebas_automatizadas\semana5\entrega_semana_5\semana5_Pruebas-E2E\ghost-e2e-cucumber
+> cucumber-js.cmd ".\features\delete-tag.feature"
+
+ Running tests in:
+ - Chrome 119.0.0.0 / Windows 10
+
+ fixture
+........{
+  code: 'E1',
+  isTestCafeError: true,
+  callsite: CallsiteRecord {
+    filename: 'C:\\Users\\diazpd\\Documents\\MISO\\Pruebas_automatizadas\\semana5\\entrega_semana_5\\semana5_Pruebas-E2E\\ghost-e2e-cucumber\\features\\step_definitions\\delete-tag.js',
+    lineNum: 71,
+    callsiteFrameIdx: 5,
+    stackFrames: [ [Object], [Object], [Object], [Object], [Object], [Object] ],
+    isV8Frames: true
+  },
+  errStack: 'TransitionAborted: TransitionAborted\n' +
+    '    at _ (http://localhost:2369/ghost/assets/vendor-71d23939faaa5d1478ead73d917111b9.js:3636:286)\n' +
+    '    at s.transitionDidError (http://localhost:2369/ghost/assets/vendor-71d23939faaa5d1478ead73d917111b9.js:1516:537)\n' +
+    '    at http://localhost:2369/ghost/assets/vendor-71d23939faaa5d1478ead73d917111b9.js:3631:226\n' +
+    '    at _ (http://localhost:2369/ghost/assets/vendor-71d23939faaa5d1478ead73d917111b9.js:3811:12)\n' +
+    '    at y (http://localhost:2369/ghost/assets/vendor-71d23939faaa5d1478ead73d917111b9.js:3809:146)\n' +
+    '    at m (http://localhost:2369/ghost/assets/vendor-71d23939faaa5d1478ead73d917111b9.js:3807:107)\n' +
+    '    at invoke (http://localhost:2369/ghost/assets/vendor-71d23939faaa5d1478ead73d917111b9.js:3377:157)\n' +
+    '    at h.flush (http://localhost:2369/ghost/assets/vendor-71d23939faaa5d1478ead73d917111b9.js:3369:83)\n' +
+    '    at p.flush (http://localhost:2369/ghost/assets/vendor-71d23939faaa5d1478ead73d917111b9.js:3380:310)\n' +
+    '    at B._end (http://localhost:2369/ghost/assets/vendor-71d23939faaa5d1478ead73d917111b9.js:3430:9)',
+  pageDestUrl: 'http://localhost:2369/ghost/#/tags',
+  id: 'B2v93d6'
+}
+....
+
+1 scenario (1 passed)
+9 steps (9 passed)
+0m59.406s
+ √ test (screenshots: C:\Users\diazpd\Documents\MISO\Pruebas_automatizadas\semana5\entrega_semana_5\semana5_Pruebas-E2E\ghost-e2e-cucumber\reports\screenshots)
+
+ 1 passed (47s)
+
+> ghost-cucumber@0.1.0 test C:\Users\diazpd\Documents\MISO\Pruebas_automatizadas\semana5\entrega_semana_5\semana5_Pruebas-E2E\ghost-e2e-cucumber
+> cucumber-js.cmd ".\features\create-tag.feature"
+
+ Running tests in:
+ - Chrome 119.0.0.0 / Windows 10
+
+ fixture
+...............
+
+1 scenario (1 passed)
+12 steps (12 passed)
+1m03.502s
+ √ test (screenshots: C:\Users\diazpd\Documents\MISO\Pruebas_automatizadas\semana5\entrega_semana_5\semana5_Pruebas-E2E\ghost-e2e-cucumber\reports\screenshots)
+
+ 1 passed (51s)
+
+> ghost-cucumber@0.1.0 test C:\Users\diazpd\Documents\MISO\Pruebas_automatizadas\semana5\entrega_semana_5\semana5_Pruebas-E2E\ghost-e2e-cucumber
+> cucumber-js.cmd ".\features\delete-tag_5_73.feature"
+
+ Running tests in:
+ - Chrome 119.0.0.0 / Windows 10
+
+ fixture
+.------------------------------------------------------------------------------------
+Execution finished. Check the report under the reports folder
+.------------------------------------------------------------------------------------
+Execution finished. Check the report under the reports folder
+.------------------------------------------------------------------------------------
+Execution finished. Check the report under the reports folder
+.------------------------------------------------------------------------------------
+Execution finished. Check the report under the reports folder
+.------------------------------------------------------------------------------------
+Execution finished. Check the report under the reports folder
+.------------------------------------------------------------------------------------
+Execution finished. Check the report under the reports folder
+.------------------------------------------------------------------------------------
+Execution finished. Check the report under the reports folder
+.{
+  code: 'E1',
+  isTestCafeError: true,
+  callsite: CallsiteRecord {
+    filename: 'C:\\Users\\diazpd\\Documents\\MISO\\Pruebas_automatizadas\\semana5\\entrega_semana_5\\semana5_Pruebas-E2E\\ghost-e2e-cucumber\\features\\step_definitions\\delete-tag_5_73.js',
+    lineNum: 78,
+    callsiteFrameIdx: 5,
+    stackFrames: [ [Object], [Object], [Object], [Object], [Object], [Object] ],
+    isV8Frames: true
+  },
+  errStack: 'TransitionAborted: TransitionAborted\n' +
+    '    at _ (http://localhost:2368/ghost/assets/vendor-f6856af9fcd8ab6533f2a4339ececbc8.js:3416:286)\n' +
+    '    at a.transitionDidError (http://localhost:2368/ghost/assets/vendor-f6856af9fcd8ab6533f2a4339ececbc8.js:1471:537)\n' +
+    '    at http://localhost:2368/ghost/assets/vendor-f6856af9fcd8ab6533f2a4339ececbc8.js:3411:226\n' +
+    '    at _ (http://localhost:2368/ghost/assets/vendor-f6856af9fcd8ab6533f2a4339ececbc8.js:3588:12)\n' +
+    '    at y (http://localhost:2368/ghost/assets/vendor-f6856af9fcd8ab6533f2a4339ececbc8.js:3586:146)\n' +
+    '    at m (http://localhost:2368/ghost/assets/vendor-f6856af9fcd8ab6533f2a4339ececbc8.js:3584:107)\n' +
+    '    at invoke (http://localhost:2368/ghost/assets/vendor-f6856af9fcd8ab6533f2a4339ececbc8.js:3168:157)\n' +
+    '    at h.flush (http://localhost:2368/ghost/assets/vendor-f6856af9fcd8ab6533f2a4339ececbc8.js:3160:83)\n' +
+    '    at p.flush (http://localhost:2368/ghost/assets/vendor-f6856af9fcd8ab6533f2a4339ececbc8.js:3171:310)\n' +
+    '    at B._end (http://localhost:2368/ghost/assets/vendor-f6856af9fcd8ab6533f2a4339ececbc8.js:3221:9)',
+  pageDestUrl: 'http://localhost:2368/ghost/#/tags',
+  id: 'DR4kHFN'
+}
+....
+
+1 scenario (1 passed)
+9 steps (9 passed)
+1m12.742s
+ √ test (screenshots: C:\Users\diazpd\Documents\MISO\Pruebas_automatizadas\semana5\entrega_semana_5\semana5_Pruebas-E2E\ghost-e2e-cucumber\reports\screenshots)
+
+ 1 passed (1m 00s)
+
+C:\Users\diazpd\Documents\MISO\Pruebas_automatizadas\semana5\entrega_semana_5\semana5_Pruebas-E2E\ghost-e2e-cucumber>
+C:\Users\diazpd\Documents\MISO\Pruebas_automatizadas\semana5\entrega_semana_5\semana5_Pruebas-E2E\ghost-e2e-cucumber>
+C:\Users\diazpd\Documents\MISO\Pruebas_automatizadas\semana5\entrega_semana_5\semana5_Pruebas-E2E\ghost-e2e-cucumber>
+C:\Users\diazpd\Documents\MISO\Pruebas_automatizadas\semana5\entrega_semana_5\semana5_Pruebas-E2E\ghost-e2e-cucumber>cd ..
+
+C:\Users\diazpd\Documents\MISO\Pruebas_automatizadas\semana5\entrega_semana_5\semana5_Pruebas-E2E>
+C:\Users\diazpd\Documents\MISO\Pruebas_automatizadas\semana5\entrega_semana_5\semana5_Pruebas-E2E>
+C:\Users\diazpd\Documents\MISO\Pruebas_automatizadas\semana5\entrega_semana_5\semana5_Pruebas-E2E>
+C:\Users\diazpd\Documents\MISO\Pruebas_automatizadas\semana5\entrega_semana_5\semana5_Pruebas-E2E>dir
+ El volumen de la unidad C no tiene etiqueta.
+ El número de serie del volumen es: 0856-4B39
+
+ Directorio de C:\Users\diazpd\Documents\MISO\Pruebas_automatizadas\semana5\entrega_semana_5\semana5_Pruebas-E2E
+
+16/11/2023  09:31 a. m.    <DIR>          .
+16/11/2023  09:31 a. m.    <DIR>          ..
+16/11/2023  01:47 a. m.    <DIR>          CypressGhost-E2E
+16/11/2023  01:47 a. m.    <DIR>          ghost-cypress
+16/11/2023  12:58 p. m.    <DIR>          ghost-e2e-cucumber
+16/11/2023  01:47 a. m.    <DIR>          ghost-e2e-kraken
+16/11/2023  01:02 p. m.               512 pruebas_vrt.bat
+16/11/2023  01:47 a. m.             1.637 README.md
+               2 archivos          2.149 bytes
+               6 dirs  208.292.179.968 bytes libres
+
+C:\Users\diazpd\Documents\MISO\Pruebas_automatizadas\semana5\entrega_semana_5\semana5_Pruebas-E2E>pruebas_vrt.bat
+
+C:\Users\diazpd\Documents\MISO\Pruebas_automatizadas\semana5\entrega_semana_5\semana5_Pruebas-E2E>cd C:\Users\diazpd\Documents\MISO\Pruebas_automatizadas\semana5\entrega_semana_5\semana5_Pruebas-E2E\ghost-e2e-cucumber
+
+C:\Users\diazpd\Documents\MISO\Pruebas_automatizadas\semana5\entrega_semana_5\semana5_Pruebas-E2E\ghost-e2e-cucumber>npm test -t .\features\create-tag.feature   && npm test -t .\features\create-tag_5_73.feature   && npm test -t .\features\cancelar-delete-tag.feature   && npm test -t .\features\cancelar-delete-tag_5_73.feature   && npm test -t .\features\delete-tag.feature   && npm test -t .\features\create-tag.feature   && npm test -t .\features\delete-tag_5_73.feature   && npm test -t .\features\create-tag.feature
+
+> ghost-cucumber@0.1.0 test C:\Users\diazpd\Documents\MISO\Pruebas_automatizadas\semana5\entrega_semana_5\semana5_Pruebas-E2E\ghost-e2e-cucumber
+> cucumber-js.cmd ".\features\create-tag.feature"
+
+ Running tests in:
+ - Chrome 119.0.0.0 / Windows 10
+
+ fixture
+...............
+
+1 scenario (1 passed)
+12 steps (12 passed)
+0m58.164s
+ √ test (screenshots: C:\Users\diazpd\Documents\MISO\Pruebas_automatizadas\semana5\entrega_semana_5\semana5_Pruebas-E2E\ghost-e2e-cucumber\reports\screenshots)
+
+ 1 passed (47s)
+
+> ghost-cucumber@0.1.0 test C:\Users\diazpd\Documents\MISO\Pruebas_automatizadas\semana5\entrega_semana_5\semana5_Pruebas-E2E\ghost-e2e-cucumber
+> cucumber-js.cmd ".\features\create-tag_5_73.feature"
+
+ Running tests in:
+ - Chrome 119.0.0.0 / Windows 10
+
+ fixture
+..------------------------------------------------------------------------------------
+Execution finished. Check the report under the reports folder
+.------------------------------------------------------------------------------------
+Execution finished. Check the report under the reports folder
+.------------------------------------------------------------------------------------
+Execution finished. Check the report under the reports folder
+.------------------------------------------------------------------------------------
+Execution finished. Check the report under the reports folder
+.------------------------------------------------------------------------------------
+Execution finished. Check the report under the reports folder
+.------------------------------------------------------------------------------------
+Execution finished. Check the report under the reports folder
+.------------------------------------------------------------------------------------
+Execution finished. Check the report under the reports folder
+.------------------------------------------------------------------------------------
+Execution finished. Check the report under the reports folder
+.------------------------------------------------------------------------------------
+Execution finished. Check the report under the reports folder
+.------------------------------------------------------------------------------------
+Execution finished. Check the report under the reports folder
+....
+
+1 scenario (1 passed)
+12 steps (12 passed)
+1m21.728s
+ √ test (screenshots: C:\Users\diazpd\Documents\MISO\Pruebas_automatizadas\semana5\entrega_semana_5\semana5_Pruebas-E2E\ghost-e2e-cucumber\reports\screenshots)
+
+ 1 passed (1m 10s)
+
+> ghost-cucumber@0.1.0 test C:\Users\diazpd\Documents\MISO\Pruebas_automatizadas\semana5\entrega_semana_5\semana5_Pruebas-E2E\ghost-e2e-cucumber
+> cucumber-js.cmd ".\features\cancelar-delete-tag.feature"
+
+ Running tests in:
+ - Chrome 119.0.0.0 / Windows 10
+
+ fixture
+.........-------------- false
+...
+
+1 scenario (1 passed)
+9 steps (9 passed)
+0m55.171s
+ √ test (screenshots:
+ C:\Users\diazpd\Documents\MISO\Pruebas_automatizadas\semana5\entrega_semana_5\semana5_Pruebas-E2E\ghost-e2e-cucumber\reports\screenshots\cancel-delete-tag)
+
+
+ 1 passed (42s)
+
+> ghost-cucumber@0.1.0 test C:\Users\diazpd\Documents\MISO\Pruebas_automatizadas\semana5\entrega_semana_5\semana5_Pruebas-E2E\ghost-e2e-cucumber
+> cucumber-js.cmd ".\features\cancelar-delete-tag_5_73.feature"
+
+ Running tests in:
+ - Chrome 119.0.0.0 / Windows 10
+
+ fixture
+.------------------------------------------------------------------------------------
+Execution finished. Check the report under the reports folder
+.------------------------------------------------------------------------------------
+Execution finished. Check the report under the reports folder
+.------------------------------------------------------------------------------------
+Execution finished. Check the report under the reports folder
+.------------------------------------------------------------------------------------
+Execution finished. Check the report under the reports folder
+.------------------------------------------------------------------------------------
+Execution finished. Check the report under the reports folder
+.------------------------------------------------------------------------------------
+Execution finished. Check the report under the reports folder
+.------------------------------------------------------------------------------------
+Execution finished. Check the report under the reports folder
+.------------------------------------------------------------------------------------
+Execution finished. Check the report under the reports folder
+.-------------- false
+...
+
+1 scenario (1 passed)
+9 steps (9 passed)
+1m10.242s
+ √ test (screenshots:
+ C:\Users\diazpd\Documents\MISO\Pruebas_automatizadas\semana5\entrega_semana_5\semana5_Pruebas-E2E\ghost-e2e-cucumber\reports\screenshots\cancel-delete-tag)
+
+
+ 1 passed (57s)
+
+> ghost-cucumber@0.1.0 test C:\Users\diazpd\Documents\MISO\Pruebas_automatizadas\semana5\entrega_semana_5\semana5_Pruebas-E2E\ghost-e2e-cucumber
+> cucumber-js.cmd ".\features\delete-tag.feature"
+
+ Running tests in:
+ - Chrome 119.0.0.0 / Windows 10
+
+ fixture
+........{
+  code: 'E1',
+  isTestCafeError: true,
+  callsite: CallsiteRecord {
+    filename: 'C:\\Users\\diazpd\\Documents\\MISO\\Pruebas_automatizadas\\semana5\\entrega_semana_5\\semana5_Pruebas-E2E\\ghost-e2e-cucumber\\features\\step_definitions\\delete-tag.js',
+    lineNum: 71,
+    callsiteFrameIdx: 5,
+    stackFrames: [ [Object], [Object], [Object], [Object], [Object], [Object] ],
+    isV8Frames: true
+  },
+  errStack: 'TransitionAborted: TransitionAborted\n' +
+    '    at _ (http://localhost:2369/ghost/assets/vendor-71d23939faaa5d1478ead73d917111b9.js:3636:286)\n' +
+    '    at s.transitionDidError (http://localhost:2369/ghost/assets/vendor-71d23939faaa5d1478ead73d917111b9.js:1516:537)\n' +
+    '    at http://localhost:2369/ghost/assets/vendor-71d23939faaa5d1478ead73d917111b9.js:3631:226\n' +
+    '    at _ (http://localhost:2369/ghost/assets/vendor-71d23939faaa5d1478ead73d917111b9.js:3811:12)\n' +
+    '    at y (http://localhost:2369/ghost/assets/vendor-71d23939faaa5d1478ead73d917111b9.js:3809:146)\n' +
+    '    at m (http://localhost:2369/ghost/assets/vendor-71d23939faaa5d1478ead73d917111b9.js:3807:107)\n' +
+    '    at invoke (http://localhost:2369/ghost/assets/vendor-71d23939faaa5d1478ead73d917111b9.js:3377:157)\n' +
+    '    at h.flush (http://localhost:2369/ghost/assets/vendor-71d23939faaa5d1478ead73d917111b9.js:3369:83)\n' +
+    '    at p.flush (http://localhost:2369/ghost/assets/vendor-71d23939faaa5d1478ead73d917111b9.js:3380:310)\n' +
+    '    at B._end (http://localhost:2369/ghost/assets/vendor-71d23939faaa5d1478ead73d917111b9.js:3430:9)',
+  pageDestUrl: 'http://localhost:2369/ghost/#/tags',
+  id: '4SbWcLP'
+}
+....
+
+1 scenario (1 passed)
+9 steps (9 passed)
+0m59.452s
+ √ test (screenshots: C:\Users\diazpd\Documents\MISO\Pruebas_automatizadas\semana5\entrega_semana_5\semana5_Pruebas-E2E\ghost-e2e-cucumber\reports\screenshots)
+
+ 1 passed (47s)
+
+> ghost-cucumber@0.1.0 test C:\Users\diazpd\Documents\MISO\Pruebas_automatizadas\semana5\entrega_semana_5\semana5_Pruebas-E2E\ghost-e2e-cucumber
+> cucumber-js.cmd ".\features\create-tag.feature"
+
+ Running tests in:
+ - Chrome 119.0.0.0 / Windows 10
+
+ fixture
+...............
+
+1 scenario (1 passed)
+12 steps (12 passed)
+1m02.725s
+ √ test (screenshots: C:\Users\diazpd\Documents\MISO\Pruebas_automatizadas\semana5\entrega_semana_5\semana5_Pruebas-E2E\ghost-e2e-cucumber\reports\screenshots)
+
+ 1 passed (50s)
+
+> ghost-cucumber@0.1.0 test C:\Users\diazpd\Documents\MISO\Pruebas_automatizadas\semana5\entrega_semana_5\semana5_Pruebas-E2E\ghost-e2e-cucumber
+> cucumber-js.cmd ".\features\delete-tag_5_73.feature"
+
+ Running tests in:
+ - Chrome 119.0.0.0 / Windows 10
+
+ fixture
+.------------------------------------------------------------------------------------
+Execution finished. Check the report under the reports folder
+.------------------------------------------------------------------------------------
+Execution finished. Check the report under the reports folder
+.------------------------------------------------------------------------------------
+Execution finished. Check the report under the reports folder
+.------------------------------------------------------------------------------------
+Execution finished. Check the report under the reports folder
+.------------------------------------------------------------------------------------
+Execution finished. Check the report under the reports folder
+.------------------------------------------------------------------------------------
+Execution finished. Check the report under the reports folder
+.------------------------------------------------------------------------------------
+Execution finished. Check the report under the reports folder
+.{
+  code: 'E1',
+  isTestCafeError: true,
+  callsite: CallsiteRecord {
+    filename: 'C:\\Users\\diazpd\\Documents\\MISO\\Pruebas_automatizadas\\semana5\\entrega_semana_5\\semana5_Pruebas-E2E\\ghost-e2e-cucumber\\features\\step_definitions\\delete-tag_5_73.js',
+    lineNum: 78,
+    callsiteFrameIdx: 5,
+    stackFrames: [ [Object], [Object], [Object], [Object], [Object], [Object] ],
+    isV8Frames: true
+  },
+  errStack: 'TransitionAborted: TransitionAborted\n' +
+    '    at _ (http://localhost:2368/ghost/assets/vendor-f6856af9fcd8ab6533f2a4339ececbc8.js:3416:286)\n' +
+    '    at a.transitionDidError (http://localhost:2368/ghost/assets/vendor-f6856af9fcd8ab6533f2a4339ececbc8.js:1471:537)\n' +
+    '    at http://localhost:2368/ghost/assets/vendor-f6856af9fcd8ab6533f2a4339ececbc8.js:3411:226\n' +
+    '    at _ (http://localhost:2368/ghost/assets/vendor-f6856af9fcd8ab6533f2a4339ececbc8.js:3588:12)\n' +
+    '    at y (http://localhost:2368/ghost/assets/vendor-f6856af9fcd8ab6533f2a4339ececbc8.js:3586:146)\n' +
+    '    at m (http://localhost:2368/ghost/assets/vendor-f6856af9fcd8ab6533f2a4339ececbc8.js:3584:107)\n' +
+    '    at invoke (http://localhost:2368/ghost/assets/vendor-f6856af9fcd8ab6533f2a4339ececbc8.js:3168:157)\n' +
+    '    at h.flush (http://localhost:2368/ghost/assets/vendor-f6856af9fcd8ab6533f2a4339ececbc8.js:3160:83)\n' +
+    '    at p.flush (http://localhost:2368/ghost/assets/vendor-f6856af9fcd8ab6533f2a4339ececbc8.js:3171:310)\n' +
+    '    at B._end (http://localhost:2368/ghost/assets/vendor-f6856af9fcd8ab6533f2a4339ececbc8.js:3221:9)',
+  pageDestUrl: 'http://localhost:2368/ghost/#/tags',
+  id: 's98vy0d'
+}
+....
+
+1 scenario (1 passed)
+9 steps (9 passed)
+1m12.113s
+ √ test (screenshots: C:\Users\diazpd\Documents\MISO\Pruebas_automatizadas\semana5\entrega_semana_5\semana5_Pruebas-E2E\ghost-e2e-cucumber\reports\screenshots)
+
+ 1 passed (1m 00s)
+
+> ghost-cucumber@0.1.0 test C:\Users\diazpd\Documents\MISO\Pruebas_automatizadas\semana5\entrega_semana_5\semana5_Pruebas-E2E\ghost-e2e-cucumber
+> cucumber-js.cmd ".\features\create-tag.feature"
+
+ Running tests in:
+ - Chrome 119.0.0.0 / Windows 10
+
+ fixture
+...............
+
+1 scenario (1 passed)
+12 steps (12 passed)
+1m02.549s
+ √ test (screenshots: C:\Users\diazpd\Documents\MISO\Pruebas_automatizadas\semana5\entrega_semana_5\semana5_Pruebas-E2E\ghost-e2e-cucumber\reports\screenshots)
+
+ 1 passed (50s)
+
+C:\Users\diazpd\Documents\MISO\Pruebas_automatizadas\semana5\entrega_semana_5\semana5_Pruebas-E2E\ghost-e2e-cucumber>
+```
+
+Ejemplo de archivos generados: <br>
+
+
+[screenshots.zip](https://github.com/Strongrow/semana5_Pruebas-E2E/files/13381261/screenshots.zip)
+
+
+
+
+
 ## Pruebas Ejecutadas para framework cypress con las siguientes funcionalidades:
 
 * Crear Nuevo Tag PE021
